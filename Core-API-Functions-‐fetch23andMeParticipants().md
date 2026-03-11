@@ -7,8 +7,7 @@ Fetches the list of publicly available 23andMe participants from the Personal Ge
 ### Type
 `async`
 
-### Returns an array containing participant objects.
-Promise<Array>
+Returns an array containing (~1,000) participant objects.
 
 ### File
 /src/js/data/get23_allUsers.js
@@ -22,5 +21,37 @@ const participants = await sdk.fetch23andMeParticipants();
 
 console.log(participants);
 
+```
+
+```json
+[
+  {
+    "dataType": "23andMe",
+    "downloadUrl": "https://my.pgp-hms.org/user_file/download/4187",
+    "id": "hu416394",
+    "name": "23andMe",
+    "profileUrl": "https://my.pgp-hms.org/profile/hu416394",
+    "publishedDate": "2025-09-04",
+    "source": "Participant"
+  },
+  {
+    "dataType": "23andMe",
+    "downloadUrl": "https://my.pgp-hms.org/user_file/download/4181",
+    "id": "hu09B28E",
+    "name": "23andme data",
+    "profileUrl": "https://my.pgp-hms.org/profile/hu09B28E",
+    "publishedDate": "2025-02-03",
+    "source": "Participant"
+  },
+  {
+    "dataType": "23andMe",
+    "downloadUrl": "https://my.pgp-hms.org/user_file/download/4177",
+    "id": "huD1C58F",
+    "name": "ZM",
+    "profileUrl": "https://my.pgp-hms.org/profile/huD1C58F",
+    "publishedDate": "2024-11-09",
+    "source": "Participant"
+  }
+]
 ```
 
