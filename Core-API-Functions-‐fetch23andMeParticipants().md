@@ -12,16 +12,18 @@ Caching the dataset provides several benefits:
 -Improves performance when loading participant lists
 -Allows repeated queries without refetching the entire dataset
 
+### Cache Workflow
+
 PGP Server
-    │
-    ▼
+│
+▼
 fetch23andMeParticipants()
-    │
-    ▼
+│
+▼
 LocalForage Cache
 (key: pgp:23andme-allUsers)
-    │
-    ▼
+│
+▼
 Application uses cached dataset
 
 ### Type
