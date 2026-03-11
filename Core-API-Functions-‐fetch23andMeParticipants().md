@@ -2,7 +2,27 @@
 
 ## fetch23andMeParticipants()
 
-Fetches the list of publicly available 23andMe participants from the Personal Genome Project (PGP).
+Fetches the list of publicly available 23andMe participants from the Personal Genome Project (PGP)
+and caches the data in the browser's persistent storage using IndexedDB via LocalForage. Cache key: pgp:23andme-allUsers
+
+### Why Caching is Used
+
+Caching the dataset provides several benefits:
+-Reduces network requests to the PGP server
+-Improves performance when loading participant lists
+-Allows repeated queries without refetching the entire dataset
+
+PGP Server
+    │
+    ▼
+fetch23andMeParticipants()
+    │
+    ▼
+LocalForage Cache
+(key: pgp:23andme-allUsers)
+    │
+    ▼
+Application uses cached dataset
 
 ### Type
 `async`
