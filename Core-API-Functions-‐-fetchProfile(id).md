@@ -1,8 +1,29 @@
 # Function Reference
 
-## fetch23andMeParticipants()
+## fetchProfile(id)
 
-Retrieves the JSON profile for a specific participant in PGP. 
+Fetches the public profile metadata for a specific Personal Genome Project (PGP) participant.  
+The result includes information about files shared by the participant, including 23andMe genotype datasets.
+
+Profile data is cached in the browser's persistent storage using **IndexedDB via LocalForage**.
+
+Cache key pattern: pgp:profile:<id>
+
+### Why Caching is Used
+
+Caching the profile provides several benefits:
+
+- Reduces repeated network requests for the same participant profile
+- Improves performance when viewing multiple participant datasets
+- Allows previously viewed profiles to load instantly
+
+### Cache Workflow
+
+PGP Server
+fetchProfile(id)
+LocalForage Cache
+(key: pgp:profile:<id>)
+Application uses cached profile
 
 ### Type
 `async`
