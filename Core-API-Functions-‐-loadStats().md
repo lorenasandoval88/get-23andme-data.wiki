@@ -1,5 +1,3 @@
-# Function Reference 
-
 ## loadStats()
 
 Retrieves summary statistics describing the number of publicly available genetic datasets hosted by the Personal Genome Project.
