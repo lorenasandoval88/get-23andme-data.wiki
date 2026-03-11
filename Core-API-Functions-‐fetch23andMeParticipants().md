@@ -13,7 +13,7 @@ Caching the dataset provides several benefits:
 -Allows repeated queries without refetching the entire dataset
 
 ### Cache Workflow
-
+```
 PGP Server
 │
 ▼
@@ -25,7 +25,7 @@ LocalForage Cache
 │
 ▼
 Application uses cached dataset
-
+```
 ### Type
 `async`
 
