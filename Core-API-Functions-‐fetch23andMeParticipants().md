@@ -16,9 +16,11 @@ Promise<Array>
 ### Example
 
 ```javascript
-import { fetch23andMeParticipants } from "./sdk.js";
+const sdk = await import("https://lorenasandoval88.github.io/get-23andme-data/dist/sdk.mjs");
 
-const participants = await fetch23andMeParticipants();
+const participants = await sdk.fetch23andMeParticipants();
+
 console.log(participants);
+
 ```
 
