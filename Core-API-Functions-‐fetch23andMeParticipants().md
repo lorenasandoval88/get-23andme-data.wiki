@@ -22,7 +22,7 @@ const participants = await sdk.fetch23andMeParticipants();
 console.log(participants);
 
 ```
-
+## Example Participants Output
 ```json
 [
   {
