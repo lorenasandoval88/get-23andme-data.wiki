@@ -16,7 +16,7 @@ Returns participant profile data as Promise<Object>, including file download lin
 ```javascript
 const sdk = await import("https://lorenasandoval88.github.io/get-23andme-data/dist/sdk.mjs");
 
-const profile = await fetchProfile("hu123456");
+const profile = await fetchProfile("hu09B28E");
 
 console.log(profile);
 ```
