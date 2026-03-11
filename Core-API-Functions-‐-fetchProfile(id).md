@@ -19,8 +19,9 @@ const sdk = await import("https://lorenasandoval88.github.io/get-23andme-data/di
 const profile = await sdk.fetchProfile("hu09B28E");
 
 console.log(profile);
+
 ```
-## Example Profile Object
+## Example Profile Output
 
 ```json
 {
