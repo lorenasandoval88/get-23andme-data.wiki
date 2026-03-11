@@ -1,5 +1,3 @@
-# Function Reference
-
 ## fetchProfile(id)
 
 Fetches the public profile metadata for a specific Personal Genome Project (PGP) participant.  
