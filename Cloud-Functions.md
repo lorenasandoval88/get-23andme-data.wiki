@@ -219,15 +219,3 @@ This code is the SDK layer.
 
 It discovers PGP participants, resolves actual file URLs, optionally peeks inside ZIPs, loads and extracts files, detects valid 23andMe headers, detects genome build, and returns standardized metadata for the worker to save into GCS and JSON outputs.
 
-
-Important output behavior: The top-level participant object can still keep:
-
-"filename": "...zip",
-"filenameExtension": "zip",
-"innerFilename": "...txt"
-
-while the loaded file result correctly uses the extracted inner TXT filename.
-
-Exports: The SDK exports the participant fetchers, loaders, parsers, filename resolver, ZIP helper, and header/build detection helpers for use in the Cloud Run worker.
-
-Overall: this code is the SDK layer. It discovers PGP participants, resolves actual file URLs, optionally peeks inside ZIPs, loads/extracts files, detects valid 23andMe headers, detects genome build, and returns standardized metadata for the worker to save into GCS and JSON outputs.
