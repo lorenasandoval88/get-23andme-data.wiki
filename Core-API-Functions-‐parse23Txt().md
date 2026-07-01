@@ -1,6 +1,6 @@
 ## Purpose
 
-`parse23Txt()` parses a raw 23andMe genome text file into a structured JavaScript object.
+`parse23Txt(txt, finalUrl)` parses a raw 23andMe genome text file into a structured JavaScript object.
 
 It takes:
 
