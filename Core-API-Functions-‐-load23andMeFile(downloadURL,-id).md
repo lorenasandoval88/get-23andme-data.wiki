@@ -11,7 +11,7 @@ This function loads a 23andMe raw genotype file from either:
 It then parses the final TXT file using:
 
 ```js
-parse23Txt(txt, filenameOrUrl)
+parse23Txt(txt, filename or finalUrl)
 ```
 
 and optionally stores the parsed result in browser cache using `localforage`.
