@@ -1,4 +1,4 @@
-## # Main Function
+# Main Function
 
 ```js
 load23andMeFile(path/url, id = null, cache = true, options = {})
