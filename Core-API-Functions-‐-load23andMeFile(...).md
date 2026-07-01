@@ -1,4 +1,7 @@
-## load23andMeFile(path, id = null, cache = true, options = {})
+## # Main Function
+
+```load23andMeFile(path, id = null, cache = true, options = {})
+```
 
 # Overall Purpose
 
@@ -18,17 +21,19 @@ parse23Txt(txt, filename or finalUrl)
 
 and optionally stores the parsed result in browser cache using `localforage`.
 
-# Main Function
-
-```js
-async function load23andMeFile(path, id = null, cache = true)
-```
 
 ## Inputs
 
-- `path`: can be a `File`, `FileList`, file-like object, local path, or URL.
+- `path`: can be a `File`, `FileList`, file-like object, local path, or URL:
+  - direct `.txt`
+  - `.zip` (uses inner `.txt`)
+  - `/_/` route (resolved to actual file URL)
+
 - `id`: optional participant ID or cache ID.
 - `cache`: defaults to `true`; if enabled, parsed data is stored and reused from `localforage`.
+- `options` (`object`, default: `{}`):
+  - `txt` (`boolean`, default: `false`)  
+    When `true`, includes raw text content (`txt`) in the returned object.
 
 # Caching Behavior
 
