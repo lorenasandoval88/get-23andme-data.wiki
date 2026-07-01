@@ -1,6 +1,7 @@
 ## # Main Function
 
-```load23andMeFile(path, id = null, cache = true, options = {})
+```js
+load23andMeFile(path, id = null, cache = true, options = {})
 ```
 
 # Overall Purpose
