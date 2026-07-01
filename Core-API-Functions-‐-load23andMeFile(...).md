@@ -1,3 +1,5 @@
+## load23andMeFile(path, id = null, cache = true, options = {})
+
 # Overall Purpose
 
 This function loads a 23andMe raw genotype file from either:
