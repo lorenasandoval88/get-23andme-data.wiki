@@ -1,13 +1,13 @@
 ## # Main Function
 
 ```js
-load23andMeFile(path, id = null, cache = true, options = {})
+load23andMeFile(path/url, id = null, cache = true, options = {})
 
 // Default: no txt (smaller return)
 const parsed = await load23andMeFile(url, id);
 
 // Explicit: include txt
-const parsedWithTxt = await load23andMeFile(url, id, true, { txt: true });
+const parsedWithTxt = await load23andMeFile(path/url, id, true, { txt: true });
 
 ```
 
