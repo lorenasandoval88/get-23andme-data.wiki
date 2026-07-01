@@ -313,14 +313,18 @@ The function returns whatever `parse23Txt()` returns.
 Based on the earlier SDK design, that is likely something like:
 
 ```js
+// Default: { txt: false } — omit txt
 {
-  txt,
-  url,
-  filename,
-  meta,
-  cols,
-  dt
+  url:      string,   // what parse23Txt used (inner .txt name for ZIPs, resolved URL for /_/)
+  finalUrl: string,   // top-level fetched URL (the .zip URL, the /_/ resolved file, or the input path)
+  filename: string,
+  meta:     string,
+  cols:     string[],
+  dt:       string[][]
 }
+
+// With { txt: true } — also includes raw text
+{ txt: string, url, finalUrl, filename, meta, cols, dt }
 ```
 
 It returns parsed 23andMe genotype data, not just metadata.
